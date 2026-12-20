@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="512" height="512" fill="none" role="img">
+  <title>Moebyte · 萌佰特</title>
+<rect x="1" y="1" width="38" height="38" rx="12" fill="#2459da"/>
+    <path d="M8 28V15.4c0-4.2 4.8-6.1 7.5-3l9.2 11.4L20 28l-7-8.8V28H8Z" fill="white"/>
+    <path d="m17 20.1 7.8-8c2.9-3 7.3-1.1 7.3 3.1V28H27v-9.6l-6.9 7.3L17 20.1Z" fill="#9ee6ef"/>
+    <path d="m15 12 8.6 10.6-3.4 3.6-8.8-11L15 12Z" fill="white"/>
+</svg>
