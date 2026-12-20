@@ -1,0 +1,53 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>preview</title><style>body{margin:0;background:#fff;color:#1f2328;font:16px/1.5 -apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif}.markdown-body{max-width:var(--w);box-sizing:border-box;margin:0 auto;padding:24px}table{border-collapse:collapse;display:table;width:100%;margin:12px 0}th,td{border:1px solid #d1d9e0b3;padding:6px 13px;text-align:left;vertical-align:middle}tr:nth-child(2n) td{background:#f6f8fa}img{max-width:100%}sub{font-size:12px}</style></head><body><article class='markdown-body'><div align="center">
+<a target="_blank" rel="noopener noreferrer" href="assets/moebyte-m.svg"><img src="assets/moebyte-m.svg" width="80" alt="Moebyte" style="max-width: 100%;"></a>
+<h1>Moebyte · 萌佰特</h1>
+<p><strong>轻量、原生的 Windows 桌面工具</strong> —— Rust + Win32 + Tauri v2，MIT 开源</p>
+<p>Lightweight, native Windows desktop tools — Rust + Win32 + Tauri v2.</p>
+<p>短链 <a href="https://lib.cx/mb" rel="nofollow">lib.cx/mb</a> · 本页是 Moebyte 在 GitHub 上的项目索引</p>
+</div>
+<h2>桌面应用</h2>
+<p>四个应用出自同一套<strong>单文件双进程</strong>架构：常驻后台的只是纯 Win32 守护进程，打开面板时才拉起 Tauri 界面，关掉就全部释放——<strong>空闲时零 WebView2 内存</strong>。均面向 Windows 10 / 11（x64），提供安装版与绿色便携版。</p>
+<ul>
+<li>
+<p><a href="https://github.com/Moebyte/FlowBar"><img src="assets/flowbar.png" width="32" alt="" style="max-width: 100%;"></a> <strong><a href="https://github.com/Moebyte/FlowBar">FlowBar</a></strong> · 任务栏系统与网络监控<br>
+嵌在任务栏的网速、CPU、内存、磁盘读写、GPU 占用与温度监控，带历史流量统计；可一键迁移 TrafficMonitor 配置。<br>
+<a href="https://github.com/Moebyte/FlowBar/releases/latest"><img src="https://camo.githubusercontent.com/90b0297859b97f5516d91362feb85782c42a7175ba0cd8b3e9b633983929b49e/68747470733a2f2f696d672e736869656c64732e696f2f6769746875622f762f72656c656173652f4d6f65627974652f466c6f774261723f7374796c653d666c61742d73717561726526636f6c6f723d323435396461266c6162656c3d254536253943253830254536253936254230254537253839253838" alt="最新版" data-canonical-src="https://img.shields.io/github/v/release/Moebyte/FlowBar?style=flat-square&amp;color=2459da&amp;label=%E6%9C%80%E6%96%B0%E7%89%88" style="max-width: 100%;"></a></p>
+</li>
+<li>
+<p><a href="https://github.com/Moebyte/MoeFlyout"><img src="assets/moeflyout.png" width="32" alt="" style="max-width: 100%;"></a> <strong><a href="https://github.com/Moebyte/MoeFlyout">MoeFlyout</a></strong> · Fluent 2 系统弹窗<br>
+音量、锁定键、麦克风静音、屏幕亮度弹窗；接管音量键，右键即可切换输出设备。<br>
+<a href="https://github.com/Moebyte/MoeFlyout/releases/latest"><img src="https://camo.githubusercontent.com/01c0a700cfbbb2bff7c07ca98cb7f549746b0d9cad9f8f9fa7b7d789a8f7b76d/68747470733a2f2f696d672e736869656c64732e696f2f6769746875622f762f72656c656173652f4d6f65627974652f4d6f65466c796f75743f7374796c653d666c61742d73717561726526636f6c6f723d323435396461266c6162656c3d254536253943253830254536253936254230254537253839253838" alt="最新版" data-canonical-src="https://img.shields.io/github/v/release/Moebyte/MoeFlyout?style=flat-square&amp;color=2459da&amp;label=%E6%9C%80%E6%96%B0%E7%89%88" style="max-width: 100%;"></a></p>
+</li>
+<li>
+<p><a href="https://github.com/Moebyte/RustSearch"><img src="assets/rustsearch.png" width="32" alt="" style="max-width: 100%;"></a> <strong><a href="https://github.com/Moebyte/RustSearch">RustSearch</a></strong> · 全盘搜索与启动器<br>
+直接读 NTFS MFT + USN Journal，双击 <code class="notranslate">Ctrl</code> 毫秒级搜全盘；附带增强的文件打开/保存对话框和终端 <code class="notranslate">Ctrl+G</code>。<br>
+<a href="https://github.com/Moebyte/RustSearch/releases/latest"><img src="https://camo.githubusercontent.com/86d7a6c35af12a9d5a1bea6f41baa9bd9064faffe73f63f2429aacfcdba57912/68747470733a2f2f696d672e736869656c64732e696f2f6769746875622f762f72656c656173652f4d6f65627974652f527573745365617263683f7374796c653d666c61742d73717561726526636f6c6f723d323435396461266c6162656c3d254536253943253830254536253936254230254537253839253838" alt="最新版" data-canonical-src="https://img.shields.io/github/v/release/Moebyte/RustSearch?style=flat-square&amp;color=2459da&amp;label=%E6%9C%80%E6%96%B0%E7%89%88" style="max-width: 100%;"></a></p>
+</li>
+<li>
+<p><a href="https://github.com/Moebyte/MoeClone"><img src="assets/moeclone.png" width="32" alt="" style="max-width: 100%;"></a> <strong><a href="https://github.com/Moebyte/MoeClone">MoeClone</a></strong> · 云盘挂载为本地磁盘<br>
+rclone 内核，70+ 协议，零知识透明加密盘与四向定时同步；Mountain Duck / RaiDrive 的免费替代。<br>
+<a href="https://github.com/Moebyte/MoeClone/releases/latest"><img src="https://camo.githubusercontent.com/b9500516f1b5b872029972eb0840afdf3b63e193f96339793b96c1204cea637e/68747470733a2f2f696d672e736869656c64732e696f2f6769746875622f762f72656c656173652f4d6f65627974652f4d6f65436c6f6e653f7374796c653d666c61742d73717561726526636f6c6f723d323435396461266c6162656c3d254536253943253830254536253936254230254537253839253838" alt="最新版" data-canonical-src="https://img.shields.io/github/v/release/Moebyte/MoeClone?style=flat-square&amp;color=2459da&amp;label=%E6%9C%80%E6%96%B0%E7%89%88" style="max-width: 100%;"></a></p>
+</li>
+</ul>
+<h2>文字冒险游戏</h2>
+<p>浏览器里打开就能玩。</p>
+<ul>
+<li>
+<p><strong><a href="https://github.com/Moebyte/mist-locked-trail">雾锁迷踪</a></strong> · Mist-Locked Trail<br>
+1948 年深秋的上海法租界，一桩女学生失踪案：分支选择、线索举证、人物信任，11 个结局。<br>
+<a href="https://moebyte.github.io/mist-locked-trail/" rel="nofollow">在线游玩</a></p>
+</li>
+<li>
+<p><strong><a href="https://github.com/Moebyte/endless-snowy-night">无尽雪夜</a></strong> · Endless Snow Night<br>
+十二个陌生人被困在暴风雪中的落雁山庄，七日一轮回——只有陈默记得一切。Twine 2 + SugarCube 2。<br>
+<a href="https://moebyte.github.io/endless-snowy-night/" rel="nofollow">在线游玩</a></p>
+</li>
+</ul>
+<h2>脚本与小工具</h2>
+<p>早期的小项目，按需更新。</p>
+<ul>
+<li><strong><a href="https://github.com/Moebyte/VPS-Scripts">VPS-Scripts</a></strong> —— 各类 VPS 脚本（仅适用于 Debian）：网络重装、DNS 配置、BBR、镜像源、Docker 等。</li>
+<li><strong><a href="https://github.com/Moebyte/QQ-Web-Redirect">QQ-Web-Redirect</a></strong> —— 解决 QQ 内页面跳转问题。</li>
+</ul>
+<hr>
+<div align="center"><sub>桌面应用均以 <a href="https://opensource.org/license/mit" rel="nofollow">MIT</a> 协议开源 · © 2026 Moebyte</sub></div></article></body></html>
